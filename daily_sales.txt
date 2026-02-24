@@ -1,0 +1,5 @@
+2025-12-27 | apple | qty=30.5 | price=180.0 | total=5490.0
+2025-12-27 | cherry | qty=21.75 | price=900.0 | total=19575.0
+2025-12-28 | apple | qty=3.0 | price=180.0 | total=540.0
+2025-12-30 | cherry | qty=1.5 | price=900.0 | total=1350.0
+2025-12-30 | apple | qty=2.5 | price=180.0 | total=450.0

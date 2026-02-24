@@ -1,0 +1,3 @@
+apple : price=180.0 quantity=214.0
+cherry : price=900.0 quantity=376.75
+banana : price=120.0 quantity=40.0
